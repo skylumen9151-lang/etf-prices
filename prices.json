@@ -1,0 +1,106 @@
+{
+  "updatedAt": "2026-12-31T14:18:17+09:00",
+  "priceDate": "2026-12-30",
+  "usdKrw": 1328.68,
+  "prices": {
+    "278530.KS": {
+      "name": "KODEX 200TR",
+      "price": 29255,
+      "prevClose": 29780,
+      "currency": "KRW",
+      "date": "2026-12-30"
+    },
+    "294400.KS": {
+      "name": "KIWOOM 200TR",
+      "price": 105915,
+      "prevClose": 107895,
+      "currency": "KRW",
+      "date": "2026-12-30"
+    },
+    "310960.KS": {
+      "name": "TIGER 200TR",
+      "price": 47295,
+      "prevClose": 48040,
+      "currency": "KRW",
+      "date": "2026-12-30"
+    },
+    "360750.KS": {
+      "name": "TIGER 미국S&P500",
+      "price": 24510,
+      "prevClose": 24525,
+      "currency": "KRW",
+      "date": "2026-12-30"
+    },
+    "379810.KS": {
+      "name": "KODEX 미국나스닥100",
+      "price": 24590,
+      "prevClose": 24645,
+      "currency": "KRW",
+      "date": "2026-12-30"
+    },
+    "411060.KS": {
+      "name": "ACE KRX금현물",
+      "price": 21350,
+      "prevClose": 21645,
+      "currency": "KRW",
+      "date": "2026-12-30"
+    },
+    "438080.KS": {
+      "name": "ACE 미국S&P500미국채혼합50액티브",
+      "price": 13140,
+      "prevClose": 13120,
+      "currency": "KRW",
+      "date": "2026-12-30"
+    },
+    "458730.KS": {
+      "name": "TIGER 미국배당다우존스",
+      "price": 14850,
+      "prevClose": 14765,
+      "currency": "KRW",
+      "date": "2026-12-30"
+    },
+    "VOO": {
+      "name": "Vanguard S&P 500 ETF",
+      "price": 670.86,
+      "prevClose": 676.87,
+      "currency": "USD",
+      "date": "2026-12-30"
+    },
+    "QQQM": {
+      "name": "Invesco Nasdaq 100 ETF",
+      "price": 275.75,
+      "prevClose": 277.83,
+      "currency": "USD",
+      "date": "2026-12-30"
+    },
+    "SCHD": {
+      "name": "Schwab US Dividend Equity ETF",
+      "price": 34.71,
+      "prevClose": 34.97,
+      "currency": "USD",
+      "date": "2026-12-30"
+    },
+    "SPY": {
+      "name": "SPDR S&P 500 ETF Trust",
+      "price": 729.61,
+      "prevClose": 736.27,
+      "currency": "USD",
+      "date": "2026-12-30"
+    },
+    "QQQ": {
+      "name": "Invesco QQQ Trust",
+      "price": 669.63,
+      "prevClose": 674.72,
+      "currency": "USD",
+      "date": "2026-12-30"
+    },
+    "KRW=X": {
+      "name": "USD/KRW 환율",
+      "price": 1328.68,
+      "prevClose": 1330.55,
+      "currency": "KRW",
+      "date": "2026-12-31"
+    }
+  },
+  "errors": []
+}
