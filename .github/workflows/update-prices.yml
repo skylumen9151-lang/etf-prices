@@ -1,0 +1,42 @@
+name: Update prices.json
+
+# 매일 03:30 KST (UTC 18:30) + 수동 실행 버튼
+on:
+  schedule:
+    - cron: '30 18 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest ETF closes and USD/KRW
+        run: python fetch_prices.py
+
+      - name: Commit and push prices.json when changed
+        run: |
+          if git diff --quiet -- prices.json && [ -z "$(git status --porcelain -- prices.json)" ]; then
+            echo "prices.json unchanged - nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add prices.json
+          git commit -m "chore: update prices.json ($(TZ=Asia/Seoul date +%Y-%m-%d))"
+          git push
