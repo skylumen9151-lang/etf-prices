@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T14:27:38+09:00",
+  "updatedAt": "2027-01-01T04:18:06+09:00",
   "priceDate": "2026-12-30",
-  "usdKrw": 1327.98,
+  "usdKrw": 1330.05,
   "prices": {
     "278530.KS": {
       "name": "KODEX 200TR",
@@ -96,7 +96,7 @@
     },
     "KRW=X": {
       "name": "USD/KRW 환율",
-      "price": 1327.98,
+      "price": 1330.05,
       "prevClose": 1330.55,
       "currency": "KRW",
       "date": "2026-12-31"
